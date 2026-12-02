@@ -6,18 +6,28 @@ layout: default
     <h1>{{ page.title }}</h1>
     <div class="post-meta">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
-      {% if page.categories.size > 0 %}
-        <span class="separator">&middot;</span>
-        {% for cat in page.categories %}
-          <span class="category">{{ cat }}</span>
-        {% endfor %}
-      {% endif %}
     </div>
   </header>
   <div class="post-content">
     {{ content }}
+    {% if page.links.size > 0 %}
+    <h2 class="post-links-title">Original {% if page.links.size > 1 %}posts{% else %}post{% endif %}</h2>
+    <ul class="post-links">
+      {% for l in page.links %}
+      <li><a href="{{ l.url }}" rel="noopener" target="_blank">{{ l.name }}</a></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+    {% if page.sources.size > 0 %}
+    <h2 class="post-links-title">Sources cited</h2>
+    <ul class="post-links">
+      {% for s in page.sources %}
+      <li><a href="{{ s.url }}" rel="noopener" target="_blank">{{ s.name }}</a></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
   </div>
   <footer class="post-footer">
-    <a href="{{ '/pages/blog' | relative_url }}">&larr; Back to Blog</a>
+    <a href="{{ '/pages/blog/' | relative_url }}">&larr; Back to Blog</a>
   </footer>
 </article>

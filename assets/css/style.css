@@ -173,6 +173,10 @@ p.closing {
 .post-list-meta { font-size: .85rem; color: var(--muted); }
 .post-list-title { font-family: var(--font-serif); font-size: 1.2rem; font-weight: 600; }
 .post-list-excerpt { color: var(--text-2); margin: .3rem 0 0; }
+.post-list-links { font-size: .9rem; margin: .4rem 0 0; }
+.post-links-title { font-size: 1.05rem; margin: 1.8rem 0 .4rem; }
+.post-links { margin: 0 0 0 1.2rem; padding: 0; }
+.post-links li { margin: .2rem 0; }
 .post-header { margin-bottom: 2rem; }
 .post-header h1 { color: var(--accent-strong); margin-bottom: .4rem; }
 .post-meta { font-size: .9rem; color: var(--muted); }

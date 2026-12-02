@@ -50,7 +50,7 @@ jobs:
           test ! -e _site/.agents
           test ! -e _site/.cursor
           test ! -e _site/cv_source
-          if grep -rniE 'deliverhealth|aanvikshiki|discovery2decision|yantra|easecare|athenaone|\+91|7003135175|9830345901' _site; then
+          if grep -rniE 'deliver[ -]?health|aanvikshiki|aaspl|discovery2decision|yantra|easecare|athenaone|\+91|7003135175|9830345901' _site; then
             echo "::error::Private details found in the built site"; exit 1
           fi
 
